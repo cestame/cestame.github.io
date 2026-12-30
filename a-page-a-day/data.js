@@ -116,7 +116,6 @@ const IDIOMS=`一心一意|做事非常专心
 家喻户晓|每家每户都知道`.split('\n').map(l=>{const[w,c]=l.split('|');return{w,c}});
 const PEOPLE=[['👵','王奶奶'],['👴','李爷爷'],['👩‍⚕️','陈医生'],['👨‍🍳','刘师傅'],['👩‍🏫','赵老师'],['👮‍♂️','孙警官'],['👨‍🌾','周大伯'],['👷‍♂️','吴师傅'],['👩‍💼','林经理'],['👧','小美'],['👦','小明'],['👨‍🎨','郑画家']];
 const LIKES=['苹果','饺子','面条','茶','西瓜','花','鱼','猫','书','蛋糕','鸟','玉米'];
-const PAIRS=[['car','bus'],['cat','dog'],['apple','tomato'],['lemon','banana'],['shirt','coat'],['bread','potato'],['sun','moon'],['tree','flower'],['peach','orange'],['chicken','bird']];
 // prompt en | zh | starter en | starter zh
 const TALK=`What did you like to eat when you were young?|你小时候喜欢吃什么？|When I was young, I liked to eat ...|我小时候喜欢吃……
 Who taught you to cook?|是谁教你做饭的？|I learned to cook from ...|我是跟……学做饭的。
@@ -132,3 +131,11 @@ What made you laugh this week?|这个星期什么事让你笑了？|I laughed wh
 What do you see outside the window now?|现在窗外能看到什么？|Outside, I can see ...|窗外我能看到……
 What dish should everyone in the family learn?|家里每个人都该学会哪道菜？|Everyone should learn to make ...|每个人都该学会做……
 What are you proud of?|你为什么事感到骄傲？|I am proud of ...|我为……感到骄傲。`.split('\n').map(l=>l.split('|'));
+// Words chosen for a day. Add a line to DAILY, and any new word to VOCAB:
+// word|Chinese|English meaning|sentence|sentence in Chinese
+const DAILY={'2026-12-29':['ambiguous','radical','indoctrinate','synonym','dire']};
+`ambiguous|模棱两可的|having more than one possible meaning|His answer was ambiguous, so I asked again.|他的回答模棱两可，所以我又问了一遍。
+radical|彻底的，激进的|very big and complete, like a total change|Moving to a new country is a radical change.|搬到一个新的国家是彻底的改变。
+indoctrinate|灌输思想|to make someone accept ideas without questioning them|Teach children to think. Do not indoctrinate them.|要教孩子思考，不要向他们灌输思想。
+synonym|同义词|a word that means the same as another word|“Large” is a synonym for “big.”|“Large”是“big”的同义词。
+dire|极其严重的|extremely serious or bad|After the flood, the town was in dire need of help.|洪水过后，这个镇急需帮助。`.split('\n').forEach(l=>{const[en,zh,def,s,sz]=l.split('|');WORDS.push({en,zh,def,s,sz,cat:'vocab'})});
