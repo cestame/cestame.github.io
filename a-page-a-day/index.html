@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Page a Day 每日一页</title>
+<meta name="description" content="Gentle daily brain games and English practice, in English and Simplified Chinese.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#CFE3DC">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="homeBtn" class="brand"></button>
+  <div class="seg" role="group" aria-label="Language 语言">
+    <button data-ui="en" lang="en">English</button><button data-ui="zh" lang="zh-CN">中文</button>
+  </div>
+</header>
+<main id="main"></main>
+<div id="live" class="sr" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
